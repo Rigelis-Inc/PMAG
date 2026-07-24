@@ -1,0 +1,31 @@
+{
+  "name": "pmag",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PMAG Day 2026 single-screen web experience",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "pmag",
+    "vite",
+    "react"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "lucide-react": "^1.26.0",
+    "motion": "^12.42.2",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.4"
+  }
+}

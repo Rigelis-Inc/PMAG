@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "cardBackground": "#FFFFFF",
+  "assetFit": "contain",
+  "sponsors": [
+    {
+      "id": "mg-pharmaceuticals",
+      "name": "M & G Pharmaceuticals Ltd",
+      "tier": "gold",
+      "logo": "web/mg-pharmaceuticals.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "unichem-ghana-group",
+      "name": "Unichem Industries Ltd",
+      "tier": "silver",
+      "logo": "web/unichem-ghana-group.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "das-pharma",
+      "name": "Dannex Ayrton Starwin PLC",
+      "tier": "silver",
+      "logo": "web/das-pharma.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "nk-pharma",
+      "name": "NK Pharma Limited",
+      "tier": "silver",
+      "logo": "web/nk-pharma.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "oaj-pharmaceuticals",
+      "name": "O. A. & J. Pharmaceutical Limited",
+      "tier": "silver",
+      "logo": "web/oaj-pharmaceuticals.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "gr-industries",
+      "name": "GR Industries Ltd",
+      "tier": "bronze",
+      "logo": "web/gr-industries.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "mes-equipment",
+      "name": "MES Equipment Limited",
+      "tier": "brass",
+      "logo": "web/mes-equipment.png",
+      "status": "needs-logo-scope-confirmation",
+      "note": "The supplied artwork also names MES Chemicals Limited."
+    },
+    {
+      "id": "kafnam-company",
+      "name": "Kafnam Company Limited",
+      "tier": "brass",
+      "logo": "web/kafnam-company.png",
+      "status": "confirmed"
+    },
+    {
+      "id": "rockmer-pharma",
+      "name": "Rockmer Pharma Ltd",
+      "tier": "brass",
+      "logo": "web/rockmer-pharma.png",
+      "status": "name-needs-confirmation",
+      "note": "The supplied logo says Rockmer Pharma Ltd; the sponsorship list says Rokmer Pharmacy Ltd."
+    },
+    {
+      "id": "luex",
+      "name": "Luex",
+      "tier": null,
+      "logo": "web/luex.png",
+      "status": "needs-tier-confirmation"
+    }
+  ]
+}
