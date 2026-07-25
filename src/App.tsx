@@ -4,8 +4,14 @@ import { EventCopy } from "./components/EventCopy";
 import { SpeakerComposition } from "./components/SpeakerComposition";
 import { SponsorStage } from "./components/SponsorStage";
 import { ProgramOverview } from "./components/ProgramOverview";
+import { AttendingMinisters } from "./components/AttendingMinisters";
+import { GoverningBoard } from "./components/GoverningBoard";
+import { EventMaterials } from "./components/EventMaterials";
+import { LiveStreamCta } from "./components/LiveStreamCta";
 import { SiteFooter } from "./components/SiteFooter";
 import { eventContent } from "./data/event";
+import { attendingMinisters } from "./data/ministers";
+import { governingBoard } from "./data/board";
 import { speakers } from "./data/speakers";
 
 export default function App() {
@@ -45,9 +51,18 @@ export default function App() {
           <SpeakerComposition speakers={speakers} reducedMotion={reducedMotion} />
         </section>
 
+        <div className="utility-grid">
+          <LiveStreamCta />
+          <EventMaterials />
+        </div>
+
         <section className="program-section">
           <ProgramOverview />
         </section>
+
+        <AttendingMinisters ministers={attendingMinisters} />
+
+        <GoverningBoard members={governingBoard} />
 
         <section className="sponsor-section">
           <SponsorStage />

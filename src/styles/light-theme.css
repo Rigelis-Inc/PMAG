@@ -1,0 +1,249 @@
+:root {
+  --light-canvas: #f6f8fb;
+  --light-surface: #ffffff;
+  --light-surface-muted: #eef3f8;
+  --light-ink: #071b46;
+  --light-copy: #526579;
+  --light-line: rgba(7, 27, 70, 0.12);
+  --light-line-strong: rgba(7, 27, 70, 0.2);
+  --light-shadow: 0 22px 55px rgba(7, 27, 70, 0.1);
+}
+
+body {
+  color: var(--light-ink);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(39, 198, 232, 0.1), transparent 24%),
+    linear-gradient(180deg, #ffffff 0%, var(--light-canvas) 42%, #eef3f8 100%);
+}
+
+.app-background {
+  background:
+    linear-gradient(90deg, rgba(7, 27, 70, 0.035) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(7, 27, 70, 0.025) 1px, transparent 1px);
+  opacity: 0.65;
+}
+
+.bg-orb--one {
+  background: radial-gradient(circle, rgba(39, 198, 232, 0.12), transparent 68%);
+}
+
+.bg-orb--two {
+  background: radial-gradient(circle, rgba(23, 119, 210, 0.1), transparent 68%);
+}
+
+.hero-panel {
+  border-color: var(--light-line);
+  background:
+    radial-gradient(circle at 18% 18%, rgba(39, 198, 232, 0.07), transparent 24%),
+    linear-gradient(145deg, #ffffff, #f5f8fc);
+  box-shadow: var(--light-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.hero-panel::before {
+  background: linear-gradient(180deg, transparent, rgba(7, 27, 70, 0.1) 30%, rgba(7, 27, 70, 0.18) 50%, rgba(7, 27, 70, 0.1) 70%, transparent);
+}
+
+.hero-panel::after {
+  box-shadow: 0 0 12px rgba(23, 119, 210, 0.25);
+}
+
+.brand-header__organiser-tile {
+  background: var(--light-surface);
+  border: 1px solid var(--light-line);
+  box-shadow: 0 8px 20px rgba(7, 27, 70, 0.1);
+}
+
+.brand-header__organiser-copy p,
+.event-copy__statement,
+.event-details-strip,
+.speaker-label__title {
+  color: var(--light-copy);
+}
+
+.brand-header__organiser-copy .eyebrow,
+.event-copy__kicker,
+.event-copy__tag,
+.event-details-strip__link,
+.speaker-label__role {
+  color: var(--blue-700);
+}
+
+.event-copy h1,
+.event-copy__supporting,
+.speaker-label__name,
+.theme-card p,
+.program-item__title,
+.people-section__header h2,
+.person-card__caption h3,
+.event-materials__copy h2 {
+  color: var(--light-ink);
+}
+
+.brand-header__event-lockup {
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+.brand-header__event-logo {
+  filter: none;
+}
+
+.theme-card {
+  border-color: var(--light-line);
+  background: linear-gradient(135deg, rgba(238, 243, 248, 0.9), rgba(255, 255, 255, 0.96));
+  box-shadow: inset 0 1px 0 #ffffff, 0 10px 30px rgba(7, 27, 70, 0.07);
+}
+
+.theme-card p {
+  color: var(--light-ink);
+}
+
+.event-copy__footer {
+  border-top-color: var(--light-line);
+}
+
+.event-copy__lead-block::before {
+  background: rgba(7, 27, 70, 0.24);
+}
+
+.theme-card .eyebrow {
+  color: var(--blue-700);
+}
+
+.event-details-strip__sep {
+  color: var(--blue-700);
+}
+
+.program-overview,
+.sponsor-stage {
+  border-color: var(--light-line);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: var(--light-shadow), inset 0 1px 0 #ffffff;
+}
+
+.program-overview__subtitle,
+.program-item__description,
+.people-section__header p,
+.event-materials__copy p {
+  color: var(--light-copy);
+}
+
+.program-flow__line {
+  background: linear-gradient(180deg, transparent, rgba(23, 119, 210, 0.18) 10%, rgba(23, 119, 210, 0.18) 90%, transparent);
+}
+
+.program-item__number,
+.program-item__time,
+.person-card__caption p {
+  color: var(--blue-700);
+}
+
+.program-overview__venue-link:hover,
+.event-details-strip__link:hover {
+  color: var(--light-ink);
+}
+
+.program-item__content,
+.site-footer {
+  border-color: var(--light-line);
+}
+
+.people-section__header .eyebrow,
+.sponsor-stage__header .eyebrow {
+  color: var(--blue-700);
+}
+
+.person-card__portrait {
+  border-color: var(--light-line);
+  background: var(--light-surface-muted);
+  box-shadow: 0 16px 34px rgba(7, 27, 70, 0.1);
+}
+
+.event-materials {
+  border-color: var(--light-line);
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 16px 36px rgba(7, 27, 70, 0.08);
+}
+
+.event-materials__link {
+  border-color: rgba(23, 119, 210, 0.34);
+  color: var(--light-ink);
+}
+
+.event-materials__link:hover {
+  border-color: var(--blue-700);
+  background: rgba(23, 119, 210, 0.07);
+}
+
+.event-materials__link--primary {
+  border-color: var(--light-ink);
+  background: var(--light-ink);
+  color: #ffffff;
+}
+
+.event-materials__link--primary:hover {
+  background: var(--blue-700);
+}
+
+.live-stream-cta {
+  border-color: rgba(206, 41, 57, 0.26);
+  background: linear-gradient(135deg, #fff7f7, #ffffff);
+  box-shadow: 0 16px 36px rgba(7, 27, 70, 0.08);
+}
+
+.live-stream-cta h2 {
+  color: var(--light-ink);
+}
+
+.live-stream-cta__eyebrow {
+  color: var(--ghana-red);
+}
+
+.featured-card--logo,
+.featured-card--secondary.featured-card--logo,
+.gold-card--logo,
+.silver-card--logo {
+  background: transparent;
+}
+
+.gold-card,
+.silver-card {
+  border-color: var(--light-line);
+  background: rgba(238, 243, 248, 0.72);
+}
+
+.gold-card--logo:hover,
+.silver-card--logo:hover {
+  background: transparent;
+}
+
+.silver-section {
+  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+}
+
+.silver-card__name,
+.gold-card__name,
+.supporting-tier p {
+  color: var(--light-copy);
+}
+
+.site-footer {
+  color: var(--light-copy);
+}
+
+.site-footer__divider {
+  color: var(--blue-700);
+}
+
+@media (max-width: 768px) {
+  .hero-panel {
+    background: linear-gradient(180deg, #ffffff, #f5f8fc);
+  }
+
+  .program-overview,
+  .sponsor-stage {
+    background: rgba(255, 255, 255, 0.92);
+  }
+}

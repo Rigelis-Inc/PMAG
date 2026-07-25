@@ -13,7 +13,7 @@ export function SiteFooter() {
         className="site-footer__link"
       >
         <img
-          src="/assets/brand/powered-by-rigelis-inc-white.png"
+          src="/assets/brand/powered-by-rigelis-inc-dark.png"
           alt="Powered by Rigelis Inc"
           className="site-footer__logo"
         />

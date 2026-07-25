@@ -108,8 +108,9 @@ export const silverSponsors: Sponsor[] = [
     id: "phyto-riker",
     name: "Phyto-Riker (GIHOC) Pharma Ltd",
     tier: "silver",
-    alt: "Phyto-Riker GIHOC Pharma Ltd wordmark placeholder",
-    status: "placeholder",
+    logo: "/assets/sponsors/silver/phyto-riker.png",
+    alt: "Phyto-Riker (GIHOC) Pharma Ltd logo",
+    status: "confirmed",
   },
   {
     id: "unichem-ghana-group",
