@@ -32,7 +32,7 @@ export const governingBoard: BoardMember[] = [
   {
     id: "ernest-opoku",
     name: "Ernest Opoku",
-    role: "Treasurer",
+    role: "Treasurer. CEO- Phyto-Riker (GIHOC) Pharmaceutical Limited",
     image: "/assets/portraits/board/ernest.jpeg",
     imageAlt: "Ernest Opoku",
   },
@@ -45,8 +45,8 @@ export const governingBoard: BoardMember[] = [
   },
   {
     id: "jason-nana",
-    name: "Jason Nana Yaw Mohan",
-    role: "Executive Member, PMAG",
+    name: "Mr Jason Nana Yaw Mohan",
+    role: "Executive Member, PMAG. ⁠⁠CEO- Unichem Industries Limited",
     image: "/assets/portraits/board/jason.jpeg",
     imageAlt: "Jason Nana Yaw Mohan, Executive Member of PMAG",
   },
