@@ -205,7 +205,9 @@ body {
 .featured-card--secondary.featured-card--logo,
 .gold-card--logo,
 .silver-card--logo {
+  border: none;
   background: transparent;
+  box-shadow: none;
 }
 
 .gold-card,
@@ -214,13 +216,27 @@ body {
   background: rgba(238, 243, 248, 0.72);
 }
 
+.silver-card--logo {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+.silver-card__logo {
+  max-height: 1.9rem;
+}
+
+.gold-card__logo {
+  mix-blend-mode: multiply;
+}
+
 .gold-card--logo:hover,
 .silver-card--logo:hover {
   background: transparent;
 }
 
 .silver-section {
-  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  mask-image: none;
 }
 
 .silver-card__name,
@@ -245,5 +261,9 @@ body {
   .program-overview,
   .sponsor-stage {
     background: rgba(255, 255, 255, 0.92);
+  }
+
+  .silver-card__logo {
+    max-height: 1.45rem;
   }
 }

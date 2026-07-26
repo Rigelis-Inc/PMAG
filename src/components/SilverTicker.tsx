@@ -24,7 +24,8 @@ export function SilverTicker({ sponsors }: SilverTickerProps) {
   const [isInteracting, setIsInteracting] = useState(false);
 
   return (
-    <div className="silver-section">
+    <div className="sponsor-tier sponsor-tier--silver silver-section">
+      <span className="sponsor-tier__label">Silver Sponsors</span>
       <div
         className={`silver-ticker ${isInteracting ? "is-interacting" : ""}`}
         tabIndex={0}

@@ -33,13 +33,21 @@ export function PremiumSponsors({
 }: PremiumSponsorsProps) {
   return (
     <div className="featured-sponsors">
-      {titleSponsors.map((sponsor) => (
-        <FeaturedCard key={sponsor.id} sponsor={sponsor} variant="primary" />
-      ))}
+      <div className="sponsor-tier sponsor-tier--title">
+        <span className="sponsor-tier__label">Title Sponsors</span>
+        <div className="featured-sponsors__title-group">
+          {titleSponsors.map((sponsor) => (
+            <FeaturedCard key={sponsor.id} sponsor={sponsor} variant="primary" />
+          ))}
+        </div>
+      </div>
 
-      {platinumSponsors.map((sponsor) => (
-        <FeaturedCard key={sponsor.id} sponsor={sponsor} variant="secondary" />
-      ))}
+      <div className="sponsor-tier sponsor-tier--platinum">
+        <span className="sponsor-tier__label">Platinum Sponsor</span>
+        {platinumSponsors.map((sponsor) => (
+          <FeaturedCard key={sponsor.id} sponsor={sponsor} variant="secondary" />
+        ))}
+      </div>
     </div>
   );
 }

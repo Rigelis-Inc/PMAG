@@ -32,11 +32,19 @@ export const sponsorStages: SponsorStage[] = [
 
 export const titleSponsors: Sponsor[] = [
   {
-    id: "eu-german-giz-pharmavax",
-    name: "European Union, German Government, GIZ & PharmaVax",
+    id: "european-union",
+    name: "European Union",
     tier: "title",
-    logo: "/assets/sponsors/title/pharmavax-partner-lockup.png",
-    alt: "Global Gateway, European Union, German cooperation, Ghana Government and GIZ partner lockup for PharmaVax support",
+    logo: "/assets/sponsors/title/european-union.png",
+    alt: "European Union logo",
+    status: "confirmed",
+  },
+  {
+    id: "german-cooperation-giz",
+    name: "German cooperation and GIZ",
+    tier: "title",
+    logo: "/assets/sponsors/title/german-cooperation-giz.png",
+    alt: "German cooperation and GIZ logo",
     status: "confirmed",
   },
 ];
@@ -153,14 +161,6 @@ export const silverSponsors: Sponsor[] = [
     alt: "Tobinco Pharmaceuticals Limited logo",
     status: "confirmed",
   },
-  {
-    id: "propharm-chemist",
-    name: "Propharm Chemist Limited",
-    tier: "silver",
-    logo: "/assets/sponsors/silver/propharm-chemist.png",
-    alt: "Propharm Chemist Limited logo",
-    status: "confirmed",
-  },
 ];
 
 export const bronzeSponsors: Sponsor[] = [
@@ -192,13 +192,6 @@ export const bronzeSponsors: Sponsor[] = [
     alt: "Unicom Chemist Ltd",
     status: "placeholder",
   },
-  {
-    id: "pharmatrust",
-    name: "Pharmatrust Ltd",
-    tier: "bronze",
-    alt: "Pharmatrust Ltd",
-    status: "placeholder",
-  },
 ];
 
 export const brassSponsors: Sponsor[] = [
@@ -224,6 +217,13 @@ export const brassSponsors: Sponsor[] = [
     status: "confirmed",
   },
   {
+    id: "propharm-chemist",
+    name: "Propharm Chemist Limited",
+    tier: "brass",
+    alt: "Propharm Chemist Limited",
+    status: "confirmed",
+  },
+  {
     id: "arise-foods",
     name: "Arise Foods Ltd",
     tier: "brass",
@@ -232,17 +232,16 @@ export const brassSponsors: Sponsor[] = [
   },
   {
     id: "rockmer-pharma",
-    name: "Rockmer Pharma Ltd",
+    name: "Rokmer Pharmacy Ltd",
     tier: "brass",
-    alt: "Rockmer Pharma Ltd",
+    alt: "Rokmer Pharmacy Ltd",
     status: "needs-confirmation",
-    note: "Logo wording says Rockmer Pharma Ltd; earlier sponsor list used Rokmer Pharmacy Ltd.",
   },
   {
     id: "regimanuel-gray",
-    name: "Regimanuel Gray Estate Ltd",
+    name: "RegiManual Gray Estate Ltd",
     tier: "brass",
-    alt: "Regimanuel Gray Estate Ltd",
+    alt: "RegiManual Gray Estate Ltd",
     status: "needs-confirmation",
   },
   {
@@ -258,6 +257,27 @@ export const brassSponsors: Sponsor[] = [
     name: "Onart Pharmacy Limited",
     tier: "brass",
     alt: "Onart Pharmacy Limited",
+    status: "placeholder",
+  },
+  {
+    id: "poku-pharma",
+    name: "PokuPharma Limited",
+    tier: "brass",
+    alt: "PokuPharma Limited",
+    status: "placeholder",
+  },
+  {
+    id: "glico-health-insurance",
+    name: "GLICO Health Insurance",
+    tier: "brass",
+    alt: "GLICO Health Insurance",
+    status: "placeholder",
+  },
+  {
+    id: "equatorial-healthcare-services",
+    name: "Equatorial Healthcare Services",
+    tier: "brass",
+    alt: "Equatorial Healthcare Services",
     status: "placeholder",
   },
 ];

@@ -20,10 +20,13 @@ function GoldCard({ sponsor }: { sponsor: Sponsor }) {
 
 export function GoldSponsors({ sponsors }: GoldSponsorsProps) {
   return (
-    <div className="gold-sponsors">
-      {sponsors.map((sponsor) => (
-        <GoldCard key={sponsor.id} sponsor={sponsor} />
-      ))}
+    <div className="sponsor-tier sponsor-tier--gold">
+      <span className="sponsor-tier__label">Gold Sponsors</span>
+      <div className="gold-sponsors">
+        {sponsors.map((sponsor) => (
+          <GoldCard key={sponsor.id} sponsor={sponsor} />
+        ))}
+      </div>
     </div>
   );
 }
