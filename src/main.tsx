@@ -9,6 +9,7 @@ import "./styles/program.css";
 import "./styles/people.css";
 import "./styles/materials.css";
 import "./styles/live-stream.css";
+import "./styles/gallery.css";
 import "./styles/light-theme.css";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
